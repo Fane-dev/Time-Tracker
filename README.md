@@ -1,59 +1,59 @@
-# Timer
+# 🕒 Time Tracker
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.7.
+A web application built with **Angular** that offers three essential time management tools:
 
-## Development server
+- **Stopwatch**: Track elapsed time accurately.
+- **Customizable Timer**: Set countdowns with hours, minutes, and seconds.
+- **Alarm Clock**: Schedule alarms with a simple interface.
 
-To start a local development server, run:
+---
 
+## 🚀 Features
+
+### ✅ Stopwatch
+- Start, pause, and reset the timer with intuitive controls.  
+- Displays elapsed time in the format **hh:mm:ss:ms** for precise tracking.  
+- Clean and responsive buttons for a smooth user experience.
+
+### ✅ Timer
+- Set countdown duration using hours, minutes, and seconds inputs.  
+- Easily adjust time values with up/down arrow buttons.  
+- Alerts the user with a notification when the countdown reaches zero.  
+- Disables controls while the timer is running to prevent accidental changes.
+
+### ✅ Alarm
+- Set an alarm time using a native time picker (`input[type="time"]`).  
+- Provides a clear visual notification when the alarm goes off.  
+- Minimalistic and user-friendly interface focused on usability.
+
+---
+
+# ▶️ How to Run the Project
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/your-username/your-repository.git
+cd your-repository
+```
+
+2. **Install dependencies:**
+
+```bash
+npm install
+```
+
+3. **Run the project locally:**
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+# 🛠️ Technologies Used
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- **Angular**  
+- **TypeScript**  
+- **HTML5 & CSS3** (including Flexbox and Media Queries)  
+- **Responsive Web Design** principles  
+- **Angular CLI** for local development and build tooling

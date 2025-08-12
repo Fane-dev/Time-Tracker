@@ -1,0 +1,47 @@
+<div class="timer-container">
+
+  <div class="time-setter">
+    <!-- Ore -->
+    <div class="unit-setter">
+      <button class="arrow" (click)="increment('hours')" [disabled]="isStarted || hours >= 99">▲</button>
+      <div class="unit-value">{{ hours.toString().padStart(2, '0') }}</div>
+      <button class="arrow" (click)="decrement('hours')" [disabled]="isStarted || hours <= 0">▼</button>
+    </div>
+
+    <span>:</span>
+
+    <!-- Minuti -->
+    <div class="unit-setter">
+      <button class="arrow" (click)="increment('minutes')" [disabled]="isStarted || minutes >= 59">▲</button>
+      <div class="unit-value">{{ minutes.toString().padStart(2, '0') }}</div>
+      <button class="arrow" (click)="decrement('minutes')" [disabled]="isStarted || minutes <= 0">▼</button>
+    </div>
+
+    <span>:</span>
+
+    <!-- Secondi -->
+    <div class="unit-setter">
+      <button class="arrow" (click)="increment('seconds')" [disabled]="isStarted || seconds >= 59">▲</button>
+      <div class="unit-value">{{ seconds.toString().padStart(2, '0') }}</div>
+      <button class="arrow" (click)="decrement('seconds')" [disabled]="isStarted || seconds <= 0">▼</button>
+    </div>
+  </div>
+
+  <p *ngIf="isStarted">Tempo rimanente: {{ formattedTime }}</p>
+
+  @if (!isStarted) {
+    <button class="button" (click)="startTimer()" [disabled]="hours === 0 && minutes === 0 && seconds === 0">
+      Avvia
+    </button>
+  }
+
+  <div class="button-container" *ngIf="isStarted">
+    @if (!isRunning) {
+      <button class="button" (click)="startTimer()">Riprendi</button>
+    }
+    @else {
+      <button class="button" (click)="pauseTimer()">Pausa</button>
+    }
+    <button class="button" (click)="deleteTimer()">Elimina</button>
+  </div>
+</div>

@@ -1,0 +1,173 @@
+.timer-container {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 10px;
+  text-align: center;
+  font-family: sans-serif;
+}
+.button-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.button{
+    width: 10em;
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 15px 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    display: inline-block;
+    gap: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.time-setter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.unit-setter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.unit-setter button {
+  width: 30px;
+  height: 30px;
+  margin: 2px 0;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.unit-setter button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+span{
+    font-size: 5em;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent !important;
+  padding: 0;
+  outline: none;
+  box-shadow: none;
+  cursor: pointer;
+  font-size: 30px !important;
+}
+
+.unit-value {
+  font-size: 6em;
+  text-align: center;
+}
+
+.timer-container p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.timer-container button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+
+/* === TABLET: max 768px === */
+@media (max-width: 768px) {
+  .timer-container {
+    max-width: 90%;
+    padding: 10px;
+  }
+
+  .unit-value {
+    font-size: 4em;
+  }
+
+  .arrow {
+    font-size: 24px !important;
+    width: 28px;
+    height: 28px;
+  }
+
+  .unit-setter button {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  span {
+    font-size: 3em;
+  }
+
+  .button {
+    width: 8em;
+    padding: 12px 4px;
+    font-size: 0.9em;
+  }
+
+  .button-container {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+/* === SMARTPHONE: max 480px === */
+@media (max-width: 480px) {
+  .timer-container {
+    max-width: 100%;
+    padding: 5px;
+  }
+
+  .unit-value {
+    font-size: 3em;
+  }
+
+  .arrow {
+    font-size: 20px !important;
+    width: 24px;
+    height: 24px;
+  }
+
+  .unit-setter button {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+  }
+
+  span {
+    font-size: 2.5em;
+  }
+
+  .button {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .time-setter {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+

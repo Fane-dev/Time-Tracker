@@ -1,0 +1,7 @@
+<div class="alarm-container">
+  <input type="time" [(ngModel)]="alarmTime" />
+
+  <p *ngIf="isAlarmSet">Sveglia impostata per: {{ alarmTime }}</p>
+
+  <app-button [text]="'Imposta'" [someFunction]="setAlarm"></app-button>
+</div>

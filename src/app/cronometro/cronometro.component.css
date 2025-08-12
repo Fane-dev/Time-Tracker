@@ -1,0 +1,7 @@
+.containerButton{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    margin-top: 5%;
+}

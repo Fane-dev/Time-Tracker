@@ -1,0 +1,26 @@
+.button{
+    width: 10em;
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 15px 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 1em;
+}
+
+@media (max-width: 768px) {
+  .button {
+    width: 5em;
+    padding: 12px 4px;
+    font-size: 0.9em;
+  }
+}
+
+/* === SMARTPHONE === */
+@media (max-width: 480px) {
+  .button {
+    width: 3em;
+    font-size: 1em;
+  }
+}

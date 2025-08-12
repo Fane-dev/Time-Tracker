@@ -33,7 +33,7 @@ A web application built with **Angular** that offers three essential time manage
 1. **Clone the repository:**
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/Fane-dev/Time-Tracker
 cd your-repository
 ```
 
